@@ -1,4 +1,4 @@
-[
+`[
   {
     "eventType": "VIEW_CLICKED",
     "timestamp": 1562858930121,
@@ -2685,4 +2685,4 @@
     "canScrollTo": false,
     "elementDescriptors": []
   }
-]
+]`
